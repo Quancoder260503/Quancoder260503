@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://quancoder260503.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+Ming+%F0%9F%91%8B;I+study+generative+models;Diffusion+%C2%B7+Flow+Matching;Post-training%3A+fast+sampling+%2B+Reinforcement-Learning+alignment" alt="Hi, I'm Ming"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+Ming+%F0%9F%91%8B;I+study+generative+models;Diffusion+%C2%B7+Flow+Matching;Post-training%3A+fast+sampling+%2B+RL+alignment" alt="Hi, I'm Ming"/>
   </a>
 </p>
 
